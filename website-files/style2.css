@@ -1,0 +1,62 @@
+.heading {
+    color: aquamarine;
+    font-family: Arial, sans-serif;
+    font-size: 36px;
+    text-align: center;
+    padding: 20px;
+    background-color: #000000;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  h1{
+    color: aquamarine;
+  }
+  body {
+    background-image:linear-gradient(rgba(0, 0, 0, 0.75),rgba(0,0,0,0.75)),url('Background5.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    color: aliceblue;
+  }
+  p{
+    font-size: 30px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    border: 1px solid black;
+    padding: 7px;
+    text-align: center;
+  }
+  
+  th {
+    background-color: #000000;
+    font-size: 44px;
+  }
+
+  p{
+    font-size: 51px;
+  }
+  .box {
+    max-width: 603px;
+    margin: 20px auto;
+    padding: 22px;
+    background-color: #000000;
+    border-radius: 4px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  .contactdetails {
+    margin-top: 30px;
+  }
+  
+  .contactdetails p {
+    margin-bottom: 13px;
+  }
